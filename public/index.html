@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Canvas Board | CS4</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/img/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Canvas Board</h1>
+            <p>Student Productivity and Assignment Tracker</p>
+        </header>
+
+        <!-- token config settings card -->
+        <section id="auth-section" class="card">
+            <h2>Canvas Connection Settings</h2>
+            <div class="input-grid">
+                <input type="text" id="domain-input" placeholder="Canvas Domain (ex. katyisd.instructure.com)" value="katyisd.instructure.com">
+                <input type="password" id="token-input" placeholder="Paste Personal Access Token">
+                <button id="connect-btn">Load Assignments</button>
+            </div>
+        </section>
+
+        <!-- task board container hidden until authenticated -->
+        <main id="board-section" class="hidden">
+            <div class="board-header">
+                <h2>Upcoming Assignments</h2>
+                <button id="logout-btn" class="secondary-btn">Reset Token</button>
+            </div>
+            
+            <div id="tasks-container" class="tasks-grid">
+                <!-- assignment cards -->
+            </div>
+        </main>
+
+        <div id="error-banner" class="error-banner hidden"></div>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
